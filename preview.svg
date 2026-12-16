@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="490" viewBox="0 0 1080 490" role="img" aria-labelledby="heading description">
+  <title id="heading">LocalGrowth synthetic report</title>
+  <desc id="description">Before 2.5 GiB, after 4.3 GiB, net +1.8 GiB. Most of the growth came from the tool-cache sessions folder.</desc>
+  <rect width="1080" height="490" rx="20" fill="#111827"/>
+  <g font-family="sans-serif">
+    <text x="34" y="42" font-size="15" font-weight="700" letter-spacing="2.4" fill="#a4c4fc">LOCALGROWTH  /  SYNTHETIC DATA</text>
+    <text x="34" y="90" font-size="36" font-weight="700" fill="#f4f7ff">Where did the space go?</text>
+    <text x="1046" y="87" text-anchor="end" font-size="17" fill="#a7bad4">Logical file sizes</text>
+    <g fill="#182336" stroke="#334155">
+      <rect x="34" y="114" width="320" height="81" rx="12"/>
+      <rect x="366" y="114" width="320" height="81" rx="12"/>
+      <rect x="698" y="114" width="348" height="81" rx="12"/>
+      <rect x="34" y="213" width="500" height="229" rx="12"/>
+      <rect x="546" y="213" width="500" height="229" rx="12"/>
+    </g>
+    <g fill="#a7bad4" font-size="16">
+      <text x="52" y="141">Before</text><text x="384" y="141">After</text><text x="716" y="141">Net change</text>
+    </g>
+    <g fill="#e6edf7" font-size="27" font-weight="700">
+      <text x="52" y="175">2.5 GiB</text><text x="384" y="175">4.3 GiB</text><text x="716" y="175" fill="#fdaa9f">+1.8 GiB</text>
+    </g>
+    <g font-size="21" font-weight="700">
+      <text x="52" y="250" fill="#fdaa9f">Largest growth</text>
+      <text x="564" y="250" fill="#8ce1bb">Largest decreases</text>
+    </g>
+    <path d="M52 268H516 M564 268H1028 M52 326H516 M564 326H1028 M52 381H516" fill="none" stroke="#334155"/>
+    <g font-size="18">
+      <text x="52" y="299" fill="#e6edf7">tool-cache/sessions/…</text>
+      <text x="516" y="299" text-anchor="end" fill="#fdaa9f">+2.3 GiB</text>
+      <rect x="52" y="310" width="320" height="4" rx="2" fill="#ee9488"/>
+      <text x="52" y="355" fill="#e6edf7">media/exports/…</text>
+      <text x="516" y="355" text-anchor="end" fill="#fdaa9f">+314 MiB</text>
+      <rect x="52" y="366" width="43" height="4" rx="2" fill="#ee9488"/>
+      <text x="52" y="410" fill="#e6edf7">tool-cache/thumbnails/…</text>
+      <text x="516" y="410" text-anchor="end" fill="#fdaa9f">+36 MiB</text>
+      <rect x="52" y="421" width="6" height="4" rx="2" fill="#ee9488"/>
+      <text x="564" y="299" fill="#e6edf7">project/dependencies/…</text>
+      <text x="1028" y="299" text-anchor="end" fill="#8ce1bb">−426 MiB</text>
+      <rect x="564" y="310" width="320" height="4" rx="2" fill="#8ce1bb"/>
+      <text x="564" y="355" fill="#e6edf7">media/temporary/…</text>
+      <text x="1028" y="355" text-anchor="end" fill="#8ce1bb">−380 MiB</text>
+      <rect x="564" y="366" width="285" height="4" rx="2" fill="#8ce1bb"/>
+    </g>
+    <text x="34" y="471" font-size="15" fill="#a7bad4">Regular-file size changes, not a measurement of free disk space.</text>
+  </g>
+</svg>

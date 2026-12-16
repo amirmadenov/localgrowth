@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "localgrowth"
+version = "0.1.0"
+description = "See where a folder grew between two read-only scans."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+keywords = ["disk-usage", "directory", "snapshot", "diff", "cli", "privacy"]
+
+[project.scripts]
+localgrowth = "localgrowth:entrypoint"
+
+[tool.setuptools]
+py-modules = ["localgrowth"]
